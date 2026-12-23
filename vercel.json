@@ -1,6 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/", "destination": "/Data_Integration_Presentation.html" }
+    {
+      "source": "/",
+      "destination": "/Data_Integration_Presentation.html"
+    },
+    {
+      "source": "/Data_Integration_Presentation.pdf",
+      "destination": "/Data_Integration_Presentation_v2.pdf"
+    }
   ]
 }
